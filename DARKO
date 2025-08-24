@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CG CARS — Véhicules d'exception</title>
+  <meta name="description" content="CG CARS — Achat & Réservation de voitures de luxe en France."/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">CG <span>CARS</span></div>
+    <nav class="nav">
+      <a href="#catalogue">Catalogue</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="phone" href="tel:+33644682802">+33 6 44 68 28 02</a>
+  </header>
+
+  <section class="hero">
+    <div class="carousel">
+      <img src="images/showroom-1.jpg" alt="Showroom 1">
+      <img src="images/showroom-2.jpg" alt="Showroom 2">
+      <img src="images/showroom-3.jpg" alt="Showroom 3">
+    </div>
+    <div class="hero-overlay">
+      <h1>Véhicules d’exception, service sur mesure</h1>
+      <p>Lamborghini, Ferrari, Bugatti, McLaren — réservation et achat immédiat.</p>
+      <a class="cta" href="#catalogue">Découvrir le catalogue</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="filters">
+      <input id="search" type="search" placeholder="Rechercher un modèle…" />
+      <select id="brandFilter">
+        <option value="">Toutes les marques</option>
+      </select>
+      <select id="sort">
+        <option value="price-asc">Prix : croissant</option>
+        <option value="price-desc">Prix : décroissant</option>
+        <option value="name-asc">Nom : A → Z</option>
+      </select>
+    </section>
+
+    <section id="catalogue" class="grid"></section>
+
+    <aside class="notice">
+      <p><strong>Note prix</strong> : tarifs indicatifs en euros (€), conversion approximative depuis USD lorsque nécessaire.</p>
+    </aside>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div>
+      <h3>CG CARS</h3>
+      <p>France • Conseil & sourcing de véhicules haut de gamme.</p>
+      <p>Tél : <a href="tel:+33644682802">+33 6 44 68 28 02</a></p>
+      <p>WhatsApp : <a href="https://wa.me/33644682802" target="_blank">Envoyer un message</a></p>
+    </div>
+    <div class="legal">
+      <p>© <span id="year"></span> CG CARS. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
